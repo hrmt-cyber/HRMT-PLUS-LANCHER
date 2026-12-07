@@ -1,0 +1,260 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080b12;
+  color: #f4f6ff;
+  font-family: 'Inter', sans-serif;
+}
+
+button, select {
+  font: inherit;
+}
+
+.launcher {
+  width: 100%;
+  max-width: 650px;
+  min-height: 100vh;
+  margin: auto;
+  padding: 24px 20px;
+  background:
+    radial-gradient(ellipse at 80% 10%, #142e5033, transparent 45%),
+    #080b12;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #202b3c;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #168dff, #6754ff);
+  border-radius: 14px;
+  font-size: 20px;
+  font-weight: 900;
+  box-shadow: 0 5px 25px #168dff44;
+}
+
+.brand h2 {
+  font-size: 17px;
+  letter-spacing: 1px;
+}
+
+.brand small {
+  color: #77869e;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.settings {
+  background: #151d2a;
+  color: white;
+  border: 1px solid #29364a;
+  width: 43px;
+  height: 43px;
+  border-radius: 12px;
+  font-size: 22px;
+}
+
+.welcome {
+  padding: 42px 0 35px;
+}
+
+.status {
+  color: #40dca0;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.status i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: #40dca0;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+.welcome h1 {
+  font-size: clamp(32px, 9vw, 48px);
+  font-weight: 900;
+  line-height: 1.15;
+  margin-top: 20px;
+  letter-spacing: -2px;
+}
+
+.welcome h1 span {
+  color: #3c9fff;
+}
+
+.welcome p {
+  color: #8290a7;
+  font-size: 12px;
+  margin-top: 14px;
+  line-height: 1.7;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  color: #aebbd0;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 16px;
+}
+
+.section-title small {
+  color: #64738a;
+}
+
+.edition {
+  margin-bottom: 30px;
+}
+
+.edition-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.edition-card {
+  text-align: left;
+  padding: 18px 13px;
+  border: 1px solid #273348;
+  border-radius: 15px;
+  background: #111925;
+  color: white;
+  min-height: 125px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.edition-card.active {
+  border: 1px solid #329cff;
+  background: linear-gradient(145deg, #15365a, #111925);
+  box-shadow: 0 0 22px #168dff20;
+}
+
+.edition-icon {
+  display: block;
+  font-size: 25px;
+  margin-bottom: 13px;
+}
+
+.edition-card b {
+  display: block;
+  font-size: 11px;
+  letter-spacing: .5px;
+}
+
+.edition-card small {
+  display: block;
+  margin-top: 7px;
+  color: #7c8ba2;
+  font-size: 9px;
+}
+
+.version-box {
+  background: #111925;
+  border: 1px solid #273348;
+  border-radius: 16px;
+  padding: 19px;
+}
+
+.version-box label {
+  display: block;
+  font-size: 10px;
+  color: #8d9bb1;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.version-box select {
+  width: 100%;
+  padding: 14px;
+  color: white;
+  background: #1b2738;
+  border: 1px solid #34445c;
+  border-radius: 10px;
+  outline: none;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 17px;
+  margin-top: 15px;
+  border-top: 1px solid #263246;
+  font-size: 10px;
+}
+
+.info-row span {
+  color: #8492a9;
+}
+
+.info-row b {
+  color: #51aaff;
+}
+
+.play-button {
+  width: 100%;
+  padding: 18px;
+  margin-top: 23px;
+  border: none;
+  border-radius: 13px;
+  background: linear-gradient(100deg, #168dff, #5759ed);
+  color: white;
+  font-size: 15px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  box-shadow: 0 8px 28px #168dff35;
+}
+
+.play-button:active {
+  transform: scale(.98);
+}
+
+.play-button span {
+  margin-right: 9px;
+}
+
+.notice {
+  color: #718098;
+  text-align: center;
+  font-size: 10px;
+  line-height: 1.6;
+  margin-top: 15px;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  color: #58677e;
+  font-size: 9px;
+  letter-spacing: 1px;
+  margin-top: 35px;
+  padding: 20px 0;
+  border-top: 1px solid #202b3c;
+}
+
